@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClassBuddy</string>
+    <string name="dashboard_welcome">Welcome, %1$s!</string>
+    <string name="calendar_selected_date">Selected Date: %1$s</string>
+</resources>
